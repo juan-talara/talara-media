@@ -1,6 +1,6 @@
 # Talara, week 52 (21 to 27 December): for review
 
-Drafts for the owner, with the redesigned images. Nothing is scheduled. Answer "ok" or "change #n".
+Drafts for the owner, with the redesigned images. Every graphic now carries the call to action: a "Book a demo" button on single images, the demo address on carousel slides and the button on each closing slide. Nothing is scheduled. Answer "ok" or "change #n".
 
 **Blog, Tue 22:** "CRM for Hostaway: what a channel manager leaves out" (text only).
 
