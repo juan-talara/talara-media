@@ -6,9 +6,9 @@ Tap a cover to play the video. Product screens are the real app on demo data. Ph
 
 ## 1. The scratch (cars)
 
-<a href="https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-1.mp4"><img src="reel-1-cover.jpg" width="300" alt="Reel 1"></a>
+<a href="https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-1.mp4"><img src="reel-1-cover.jpg" width="300" alt="Reel 1"></a>
 
-[Play Reel 1](https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-1.mp4)
+[Play Reel 1](https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-1.mp4)
 
 ![Reel 1, scene by scene](reel-1-sheet.jpg)
 
@@ -18,9 +18,9 @@ Tap a cover to play the video. Product screens are the real app on demo data. Ph
 
 ## 2. The late car (cars)
 
-<a href="https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-2.mp4"><img src="reel-2-cover.jpg" width="300" alt="Reel 2"></a>
+<a href="https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-2.mp4"><img src="reel-2-cover.jpg" width="300" alt="Reel 2"></a>
 
-[Play Reel 2](https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-2.mp4)
+[Play Reel 2](https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-2.mp4)
 
 ![Reel 2, scene by scene](reel-2-sheet.jpg)
 
@@ -30,9 +30,9 @@ Tap a cover to play the video. Product screens are the real app on demo data. Ph
 
 ## 3. The busiest car (cars)
 
-<a href="https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-3.mp4"><img src="reel-3-cover.jpg" width="300" alt="Reel 3"></a>
+<a href="https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-3.mp4"><img src="reel-3-cover.jpg" width="300" alt="Reel 3"></a>
 
-[Play Reel 3](https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-3.mp4)
+[Play Reel 3](https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-3.mp4)
 
 ![Reel 3, scene by scene](reel-3-sheet.jpg)
 
@@ -42,9 +42,9 @@ Tap a cover to play the video. Product screens are the real app on demo data. Ph
 
 ## 4. The 11 PM inquiry (cars and villas)
 
-<a href="https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-4.mp4"><img src="reel-4-cover.jpg" width="300" alt="Reel 4"></a>
+<a href="https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-4.mp4"><img src="reel-4-cover.jpg" width="300" alt="Reel 4"></a>
 
-[Play Reel 4](https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-4.mp4)
+[Play Reel 4](https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-4.mp4)
 
 ![Reel 4, scene by scene](reel-4-sheet.jpg)
 
@@ -54,9 +54,9 @@ Tap a cover to play the video. Product screens are the real app on demo data. Ph
 
 ## 5. Checkout at 11, guests at 4 (villas)
 
-<a href="https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-5.mp4"><img src="reel-5-cover.jpg" width="300" alt="Reel 5"></a>
+<a href="https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-5.mp4"><img src="reel-5-cover.jpg" width="300" alt="Reel 5"></a>
 
-[Play Reel 5](https://raw.githubusercontent.com/juan-talara/talara-media/main/reels/set-01/reel-5.mp4)
+[Play Reel 5](https://cdn.jsdelivr.net/gh/juan-talara/talara-media@db5e8d072ef1bf33642ef45e75a9727f38339555/reels/set-01/reel-5.mp4)
 
 ![Reel 5, scene by scene](reel-5-sheet.jpg)
 
