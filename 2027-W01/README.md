@@ -231,7 +231,7 @@ The work order on slide 4 is drawn as an illustration, not a screenshot.
 
 ## B · Tue 5 · Blog: How to review a rental year: five numbers to read
 
-A draft on its own branch in the product repo, not published. About 1,530 words, a 6 minute read. It teaches the review for cars and villas, with one labeled example each, and says where Talara keeps the numbers.
+A draft on its own branch in the product repo, not published. About 1,500 words, a 6 minute read. Fact-checked on 31 December against the site and the product's reporting guide; two passages that repeated the site's profit per car guide were rewritten. It teaches the review for cars and villas, with one labeled example each, and says where Talara keeps the numbers.
 
 <details><summary>Read the article</summary>
 
@@ -241,7 +241,7 @@ A rental year review is a reading of last year's completed rentals and stays, ca
 
 Reviewing the year means working out a few numbers the same way for every car or villa, over the same twelve months, and asking what each one tells you to change. It comes before new rates because a rate is a bet on demand, and last year is your own record of what demand did at each price, month by month.
 
-Five numbers do most of the work. A car fleet reads two of them: utilization and profit per car. A villa business reads three: occupancy, the average daily rate (ADR) and RevPAR, the revenue per available night.
+Five numbers do most of the work. A car fleet reads two of them: utilization and profit per car. A villa business reads three: occupancy, the average daily rate (ADR) and RevPAR, revenue per available room, which for a villa is the revenue per available night.
 
 ### How do you calculate utilization for a rental car?
 
@@ -256,16 +256,14 @@ Work it for each car and each month as well as for the year. A fleet-wide yearly
 
 ### Why read utilization next to profit per car?
 
-Read utilization next to profit per car because a busy car can still be the least profitable one in the fleet. Profit per car is the revenue from a car's completed rentals, less the costs that car carries: financing or owner pay, insurance, servicing, repairs and cleaning.
+Utilization says how often a car went out. It doesn't say whether the car made money, and a car that is out every weekend can still be the least profitable one in the fleet. So read each car's utilization beside its profit for the same months.
 
-Put the two side by side for each car and read where it lands:
+Two readings tell you the most:
 
-- Many rented days, high profit: the car is earning its place.
-- Many rented days, low profit: the price may be too low, or the car may cost too much to run.
-- Few rented days, high profit: the car may earn more with more promotion.
-- Few rented days, low profit: the price may be too high, or renters may not be finding the car.
+- Busy and thin. High utilization with little profit means the days are selling for too little, or the car costs too much to keep. Look at the rate and the costs before adding more days.
+- Quiet and strong. Low utilization with good profit on each rented day means the car earns well when it goes out. More days are worth more than a higher rate.
 
-Compare partner cars with owned cars on profit per rented day as well as for the year, because every rented day of a partner car pays its owner. The profit per car guide works through an owned car and a partner car, and the profit and day rate calculator runs the same sums with your own figures.
+A partner car needs one more look, because its owner is paid for every rented day: compare it with your own cars on profit per rented day as well as for the year. How to work out profit per car, with an owned car and a partner car as examples, is in the profit per car guide, and the profit and day rate calculator runs the sums with your own figures.
 
 ### How do you calculate occupancy, ADR and RevPAR for a villa?
 
@@ -290,14 +288,9 @@ These figures are for illustration only. RevPAR is the number to compare villas 
 
 ### What counts as revenue when you read the year?
 
-Count what completed, not what was booked. Count a rental or a stay in the month it completes, because a booking can still be extended, shortened or canceled. A stay booked in November for March belongs to March.
+Read the year from what completed. A booking can still be extended, cut short or canceled, so a rental or a stay belongs to the month it completes. A stay booked in November for March belongs to March.
 
-Then take out the money that isn't yours:
-
-- Deposits: not revenue. A car's deposit or a villa's security deposit is held against charges, and only the charges taken from it count.
-- Taxes, tolls and tickets: not revenue. They pass through you to someone else.
-
-Decide once how to treat everything else, such as delivery fees, extra miles, damage charges and cleaning fees, and treat every car or villa the same way in every month.
+Leave out money you only hold or hand on. A car's deposit or a villa's security deposit stays out unless a charge was taken from it, and taxes, tolls and tickets go on to someone else. For the rest, such as delivery fees, extra miles, damage charges and cleaning fees, pick one rule and keep it for every car, every villa and every month.
 
 ### Where did the business come from, and why were deals lost?
 
@@ -318,7 +311,7 @@ Set goals by month, because a rental year is seasonal. Start from each month's c
 
 Write down the rules you used, so next January's review compares the same things.
 
-In Talara, an Administrator sets a monthly revenue goal for the business and for each seller in Settings › Goals, and each seller sees the business's goal and their own. Progress toward a goal counts revenue as it's booked, so read it beside the P&L, which counts each rental in the month it completes.
+In Talara, an Administrator sets a monthly revenue goal for the business and for each seller in Settings › Goals, and each seller sees the business's goal and their own. Progress toward a goal is booked revenue, so read it beside the P&L, which counts each rental in the month it completes.
 
 ### Where does Talara keep a year's numbers?
 
